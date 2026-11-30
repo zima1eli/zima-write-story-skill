@@ -24,12 +24,12 @@
 ## 使用流程
 
 1. 上游依据本书大纲、已接受正文和作者要求生成本书配置、卷章纲及首批可写材料。每章标风险和回报点。章纲目录、结构规划、可直接扩写的范围分别验收。
-2. 在本书配置中选择轻量、标准或严格档，默认标准；作者可按批调整。每章至少 3000 字，可按书调高。开篇要求、回报间隔、章末牵引、平台节点、更新节奏和平台红线均由本书配置启用。
+2. 在本书配置登记审查与连载参数。按共用规范核对[正式单章字数](zima-scroll-rod-and-chapter-outline/references/package-lifecycle.md#正式单章字数)、[审查档位](zima-scroll-rod-and-chapter-outline/references/package-lifecycle.md#审查档位)和[关键章判定](zima-scroll-rod-and-chapter-outline/references/package-lifecycle.md#关键章判定)。
 3. 主编验收当前执行包。首次开写时对照大纲和章纲落实文风；按 `knowledge_base_root` 查模块，按 `expression_skill_dirs` 定位外部表达技能。没有合适的文风来源时，用本章场景与作者选定写法。续章沿用已确认且适用的记录。
-4. 标准档每章共用一张章卡，记录硬点短引、状态变化、候选与稿件版本。事实 checker 默认另开上下文，只接收执行包、本章正文、上一卡与红线。关键章深审，揭晓章分两轮盲读。轻量档用精简卡，严格档逐章保留四阶段证据。
+4. 事实 checker 从独立上下文核对本章修订，收取执行包、本章正文、上张章卡与红线。主编逐项登记硬点原句、候选状态及其证据。[章卡写法](zima-write-web-story/references/execution-modes-and-feedback.md#填写章卡)
 5. 批末横读相邻章节，核对重复、节奏、伏笔和配置的回报间隔。主编统一裁决候选、更新正式实绩和进度；恢复时从最近有效章卡或已有报告指针接续。
 
-配置字段见[上游初始化说明](zima-scroll-rod-and-chapter-outline/references/project-initialization.md)，章卡与档位见[下游审查说明](zima-write-web-story/references/execution-modes-and-feedback.md)，包状态、失效、入账及四项完成判断见[生命周期规范](zima-scroll-rod-and-chapter-outline/references/package-lifecycle.md)。
+配置字段见[上游初始化说明](zima-scroll-rod-and-chapter-outline/references/project-initialization.md)，包状态、失效、入账及四项完成判断见[生命周期规范](zima-scroll-rod-and-chapter-outline/references/package-lifecycle.md)。
 
 ## 小说表达
 
@@ -47,7 +47,7 @@ python -X utf8 scripts/build-templates.py
 python -X utf8 scripts/verify_repository.py --self-test
 ```
 
-两条生成命令均支持 `--check` 只读核验。分层核对的实施状态和行为验证见[本轮记录](verification/2026-11-30-tiered-review/status.md)。改动前的备份标签为 `backup/source-skills-before-20261130`。
+两条生成命令均支持 `--check` 只读核验。分层核对的首轮交付见[实施记录](verification/2026-11-30-tiered-review/status.md)，后续勘误、输入用量及整章验证见[冷启动复核](verification/2026-11-30-cold-review/status.md)。首轮改动前的备份标签为 `backup/source-skills-before-20261130`。
 
 ## 历史验证
 

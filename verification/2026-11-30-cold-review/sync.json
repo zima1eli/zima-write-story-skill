@@ -1,0 +1,38 @@
+{
+  "source": "ce9d2cc3421ae1e82c9e8f52fd28af4585b513f6",
+  "base": "d59ec840abfbf966d3c751744f19504903a11d8f",
+  "targets": {
+    "desktop": {
+      "managed": 48,
+      "changed_logical": 29,
+      "changed_physical": 29,
+      "protected": 19,
+      "other_project_files": 0,
+      "mismatches": [],
+      "links_preserved": 0,
+      "verified_logical_files": 48
+    },
+    "project-1": {
+      "managed": 153,
+      "changed_logical": 96,
+      "changed_physical": 73,
+      "protected": 800,
+      "other_project_files": 743,
+      "mismatches": [],
+      "links_preserved": 2,
+      "book_config_sha256": "e9309196b7c5dd831fba8168dd181a88034df9f17661caf2dcfed06a3043ee0e",
+      "verified_logical_files": 896
+    },
+    "project-2": {
+      "managed": 48,
+      "changed_logical": 29,
+      "changed_physical": 29,
+      "protected": 40,
+      "other_project_files": 21,
+      "mismatches": [],
+      "links_preserved": 0,
+      "book_config_sha256": "dcaf102b1eb39c9af646b8f77cd57497477473c4b30d0dd47e2ed26404fedb92",
+      "verified_logical_files": 69
+    }
+  }
+}

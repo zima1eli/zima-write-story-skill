@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-astra",
+  "effort": "ultra",
+  "independent_reads": 6,
+  "common_questions_sha256": "7b2c86dca7be8870f71bd8e36e8083cdd01ea86b96588b6d76acbb5fa98ace91",
+  "injected_material_sha256": [
+    "bf4167b7c67e302c8649724ae1b2f6f717d2b03913032507916bbc074d99afa0",
+    "32a9de26786564fd6569b0af32c6784490c7abd431918db31d2a37c60bda9137",
+    "5e220f8e4ae81952204b446a4eb5b208e6c15ab47fd0191f7d7808302f35c7e2",
+    "ffcfeed58210934321a79b95ce88aadd41104b53984c3bf02496ae1d3c971b87",
+    "47f6aec8526869670e020de8ded7f6dfac0e79ca863dbbbb753a7e4b0f1d7b93",
+    "09cbf8a7824ad19698f5608e750e0ecbfbe62812457bb4ab87d1f04904ddfc1d"
+  ],
+  "input_tokens": 299565,
+  "cached_input_tokens": 273792,
+  "uncached_input_tokens": 25773,
+  "first_request_input": 29222,
+  "cumulative_input": [
+    29222,
+    64155,
+    103248,
+    147674,
+    195513,
+    246421,
+    299565
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "source": "118393b37d96622b10b1c7733d1a42ad323bc6da",
+  "files": {
+    "zima-scroll-rod-and-chapter-outline/SKILL.md": "05c0e56580c135a66c3bfd611cda9c30823b9a6bf06a473087db8d438e040c73",
+    "zima-scroll-rod-and-chapter-outline/references/project-initialization.md": "7d3a20376816b98dbb6e23290ada5e339de54c6d3b621b00fd4201f80336c6a4",
+    "zima-scroll-rod-and-chapter-outline/references/workflow.md": "69a579a08c02e4a45fb497cdc93a3fe6a6444d772cd0881e7f920d37d232f6a1",
+    "zima-scroll-rod-and-chapter-outline/references/handoff-contract.md": "0fdef2833040a124fc485f43eaa09747c39205b440b8f6f766217f3d8cba0fec",
+    "zima-write-web-story/SKILL.md": "7738b0459322ea086279e19d39c213688d0a86f8c597aa37b5b3ee70cf7006a5",
+    "zima-write-web-story/references/workflow.md": "36ee41549835f2cbc91e0d68224e3a2a98e3e5fb891dde80054507f60e3281e1",
+    "zima-write-web-story/references/execution-modes-and-feedback.md": "72f818cc619eb360af55aa3b2db887ecf5312a98eb88c6df0b92b0f37674de34",
+    "zima-write-web-story/references/quality-gates.md": "c9c4f62922f3c3de9023c050d223f6dbb7a8989c46ee40f80286241fc5981faf",
+    "zima-write-web-story/references/handoff-contract.md": "39bf778c1e98a00fa5a2cf2cf2c6e5dd91c77aee0e64fddab4f131178ce9e1e2",
+    "zima-write-web-story/references/context-and-drift-protocol.md": "a047585b0fc27fe0271d3be1dcec1744e23683ed9a10b08921abe581b241ae1e",
+    "zima-write-web-story/references/agent-contracts.md": "115bbfb3822e907928922da6238e52307a9989c8b2d9fd541b42a7d6a75e1fb8",
+    "zima-write-web-story/references/package-lifecycle.md": "b3034bbf26dae4b2ed3c6e74b36b542fb9b3d33eabc2813a060bb67c5c71824f",
+    "zima-write-web-story/references/expression-skills.md": "9ceb61f3987a3311c5c881e887093b0e353ae3bcd235442ac7fcb7ba039156c0",
+    "zima-write-web-story/references/human-writing-fiction.md": "34c711937bc3736700fc176ee6ff8d9fd15573bdc3711cbb5209fd3fb739356d",
+    "zima-write-web-story/references/scene-review.md": "0441f077ed9251aa5a1600c875d7af1f8868f9b1279ea9d54bbe6e316729e1b5",
+    "zima-write-web-story/references/humanizer-zh-fiction.md": "db2de4836ef95a6920fea140016afa0099e436f09325ece1a0a895c640d75825",
+    "zima-write-web-story/references/wiki-routing.md": "c764fd8b0ffa0abac3e9ec6eaa7688b3880f8515b399fae95285c5938e48a703"
+  },
+  "chunks": [
+    {
+      "part": 1,
+      "bytes": 19781,
+      "sha256": "bf4167b7c67e302c8649724ae1b2f6f717d2b03913032507916bbc074d99afa0"
+    },
+    {
+      "part": 2,
+      "bytes": 14111,
+      "sha256": "32a9de26786564fd6569b0af32c6784490c7abd431918db31d2a37c60bda9137"
+    },
+    {
+      "part": 3,
+      "bytes": 18568,
+      "sha256": "5e220f8e4ae81952204b446a4eb5b208e6c15ab47fd0191f7d7808302f35c7e2"
+    },
+    {
+      "part": 4,
+      "bytes": 11633,
+      "sha256": "ffcfeed58210934321a79b95ce88aadd41104b53984c3bf02496ae1d3c971b87"
+    },
+    {
+      "part": 5,
+      "bytes": 10017,
+      "sha256": "47f6aec8526869670e020de8ded7f6dfac0e79ca863dbbbb753a7e4b0f1d7b93"
+    },
+    {
+      "part": 6,
+      "bytes": 7155,
+      "sha256": "09cbf8a7824ad19698f5608e750e0ecbfbe62812457bb4ab87d1f04904ddfc1d"
+    }
+  ],
+  "common_questions_sha256": "7b2c86dca7be8870f71bd8e36e8083cdd01ea86b96588b6d76acbb5fa98ace91"
+}

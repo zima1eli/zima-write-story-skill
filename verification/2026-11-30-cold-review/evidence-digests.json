@@ -1,0 +1,33 @@
+{
+  "cold_answer_sha256": {
+    "R": "47262a052d5138d325b61d4d55d9fe3d439ed70742360f3109acbb59ac51bb8b",
+    "S": "6d04a2f8faf40b2473c16cc02e6217631630b737fcca627f6e09c2eed148863f",
+    "T": "27e639d084eaddf958e3cba5c5afc6df64b7d6de2f384bdc65a62dbb684aae06",
+    "U": "2fd924b9233dcc6de36af607557dc20197ef2901c7d08ac2058a6c84f4c0e232",
+    "V": "95bc7cfed27d2f5286261aad91fb04e776d3c4423c164421aad4d2ce51be722d",
+    "W": "7a92d7a41a96f4d40727b153dd907515f1b8f679bf321f928439b6e7e9fde5fd"
+  },
+  "long_task_sha256": "f8f8578543eb44873f2140b6611c05225d6b5d064aa13c0bf370574928e4bb71",
+  "long_rubric_sha256": "a1747b447c6b71baf596bd0b90e2216d7eeaa57cad1563fc5cdedc823d1474c4",
+  "anonymous_review_sha256": [
+    "b2e8f4bbfe4bdba031e4c9d6a43669f5f50b85fc9693e8742729973f11761d8c",
+    "f14bb51de2fa0f1192962c1d68a38bfad9381fd8eb8dc92d73eecad796993e24"
+  ],
+  "two_chapter_samples": {
+    "baseline.md": {
+      "sha256": "370f48bd7bf6f6655ed0f758599372aad314b41e1894145b910803c4a9084c2b",
+      "body_non_whitespace_codepoints": [
+        3174,
+        3248
+      ]
+    },
+    "candidate.md": {
+      "sha256": "7360740dbffd75f0887ccb4ffc3b563e8a8842096bb1e6993d393fc8f2d34707",
+      "body_non_whitespace_codepoints": [
+        3106,
+        3241
+      ]
+    }
+  },
+  "accepted_cards_sha256": "0e4d43c964865b73be08c559cd9f96f5a8b910edc8cdb4d87a165405c750adf7"
+}

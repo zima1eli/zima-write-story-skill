@@ -1,0 +1,54 @@
+{
+  "source": "c9e19fb750a43bc2ada0a14ef96fc53d25631cdf",
+  "files": {
+    "zima-scroll-rod-and-chapter-outline/SKILL.md": "956ba1c4839574e3cddc4d70439417e4d0fcfaa2ce16952cf71273af06e9c197",
+    "zima-scroll-rod-and-chapter-outline/references/project-initialization.md": "174796096190b1b3437bc3c011665f6a595e4f6ceb47a0f8488b278bf0ba7174",
+    "zima-scroll-rod-and-chapter-outline/references/workflow.md": "8419c8913a7b72fd0cea28ba0430e2440b34eb3a4c8ce23511daa20f45c23495",
+    "zima-scroll-rod-and-chapter-outline/references/handoff-contract.md": "ed80947accefe4c4ccdf65d974b6775acb30ad2299d0f261ab561968fd03c284",
+    "zima-write-web story/SKILL.md": "61d4905fa679e1f3e6dea501c1fd8ea342a82a75b0a598abb8c47fa3567cdf0c",
+    "zima-write-web story/references/workflow.md": "6adb91de6ae6b81762f6b61b16339871dd43fbbd87ec9f0968585a2f4c786e06",
+    "zima-write-web story/references/execution-modes-and-feedback.md": "edeac2354505cdc9e9d0977177a915894f88e4bb190c86038f9e54658cc08d4f",
+    "zima-write-web story/references/quality-gates.md": "60d6e5f65d00b91151a86f3ac958d83eb790410b34920244cf3e64e7ca1d3264",
+    "zima-write-web story/references/handoff-contract.md": "2075823ec069a19f4d443abe5a379d08334bd81d1105e7727e0c8d9efb6b48b2",
+    "zima-write-web story/references/context-and-drift-protocol.md": "5abb74718e3b36a5633835290b7f77183a1e54c467d8c17f0bf8d5559376b5e8",
+    "zima-write-web story/references/agent-contracts.md": "2a6df60d878016ff25d858b016e93fbf1a57ea0faff890d161b456f90af26ab0",
+    "zima-write-web story/references/expression-skills.md": "b6c2292c6e17cee32f12c15baff6b82c146917e5195886c55224f41781a074a8",
+    "zima-write-web story/references/human-writing-fiction.md": "4d39ebb9138a50ceccaefea0c57571421e65761c6b4d7d720323d2945e471c18",
+    "zima-write-web story/references/scene-review.md": "4e8d5f15722f188d1c37a40eb4d8be778242c38b03fd99af21f09be59c0daf47",
+    "zima-write-web story/references/humanizer-zh-fiction.md": "76deceeecf8425e14d4ca276ef35c853c1cd0af5a6dd542e681dda74000ab666",
+    "zima-write-web story/references/wiki-routing.md": "e9c76e47dd120b748ffb5127406536877487bdc08c1b0edf77ad12aca5818446"
+  },
+  "chunks": [
+    {
+      "part": 1,
+      "bytes": 24154,
+      "sha256": "ba971448b56aa0bd19d7f315343e460f59c53e4a85f858ab003887ebe200f0f5"
+    },
+    {
+      "part": 2,
+      "bytes": 20797,
+      "sha256": "53deef3fac35a1306db826d7d3c5cc80508abecc7f3fb9fe4d9faf4ad2163b6b"
+    },
+    {
+      "part": 3,
+      "bytes": 21401,
+      "sha256": "09501a9dc234eec62acb28be311a54d5dc522339a90c335a65ae5c270f8fd62a"
+    },
+    {
+      "part": 4,
+      "bytes": 18517,
+      "sha256": "09d33bcabb4f9d76628a3f71a88adf279db4275e12c76608d22d3bcf13c881be"
+    },
+    {
+      "part": 5,
+      "bytes": 19122,
+      "sha256": "2c5dbb7b275cf1b1c8f03056095c364304faef217ff112c4db69979cfbd4bdb9"
+    },
+    {
+      "part": 6,
+      "bytes": 7155,
+      "sha256": "09cbf8a7824ad19698f5608e750e0ecbfbe62812457bb4ab87d1f04904ddfc1d"
+    }
+  ],
+  "common_questions_sha256": "7b2c86dca7be8870f71bd8e36e8083cdd01ea86b96588b6d76acbb5fa98ace91"
+}
