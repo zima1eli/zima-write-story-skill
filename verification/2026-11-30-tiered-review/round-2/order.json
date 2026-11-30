@@ -1,0 +1,10 @@
+{
+  "C09": {
+    "A": "candidate",
+    "B": "baseline"
+  },
+  "C15": {
+    "A": "baseline",
+    "B": "candidate"
+  }
+}

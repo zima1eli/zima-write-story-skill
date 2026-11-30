@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "counts": {
+    "skills": 2,
+    "evals": 68,
+    "fixtures": 3,
+    "template_sources": 3,
+    "templates": 9,
+    "matching_role_bodies": 3,
+    "matching_lifecycle_copies": 1,
+    "local_references": 143,
+    "utf8_files": 50
+  },
+  "errors": [],
+  "scope": "Source packaging only. Behavioral cases and actual client loading require separate evidence.",
+  "validator_self_tests": 12
+}

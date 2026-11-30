@@ -5,9 +5,9 @@
 | 源目录 | 职责 |
 | --- | --- |
 | [zima-scroll-rod-and-chapter-outline](zima-scroll-rod-and-chapter-outline/SKILL.md) | 大纲解析、本书初始化、按需材料、卷章纲、规划审查、首批和续批交接 |
-| [zima-write-web story](<zima-write-web story/SKILL.md>) | 验收执行包、正文、润色、事实检查、主审、实绩回写和断点恢复 |
+| [zima-write-web-story](<zima-write-web-story/SKILL.md>) | 验收执行包、正文、润色、事实检查、主审、实绩回写和断点恢复 |
 
-目录名及技能标识沿用原版。正文技能的标识为 `zima-write-web-story`，源目录含空格。
+正文技能源目录与安装标识均为 `zima-write-web-story`。
 
 ## 主要用途
 
@@ -23,29 +23,40 @@
 
 ## 使用流程
 
-1. 将本书大纲、已有项目材料和要求范围交给上游。上游生成本书配置，说明来源、POV、风格依据、硬约束和设计空间；根据内容与阶段决定需要哪些材料，可合并文件。
-2. 规划审查区分目录、结构规划和可直接扩写三种深度。首批按已审规划与初始状态验收并激活执行包，无需不存在的上一批报告。
-3. 下游首次准备写正文时，先读全书大纲、当前章纲和执行卡，核对本书已经选定的文风。文风待定时，到 `D:\knowledge base\zima-fiction` 查阅相符的文风模块，记录模块名称、来源及本章具体写法。没有可用知识库或合适模块时，用当前场景和作者讨论写法，选定后开写。续章复用仍然适用的选择。
-4. 下游核对项目当前入口和执行包的书标识、范围、版本、来源及验收证据。初稿、润色、检查、修复复审和主审可本地分角色执行，也可实际委派，各阶段保留真实记录。
-5. 主审接受后才把候选变化写入事实状态，再修订后续规划，验收并激活下一包。修订使受影响报告或包失效，恢复时从有效的逐章阶段继续。
-6. 分别记录本批完成、用户范围完成、下一批就绪和全书结束。没有下一批时不造包；授权范围内的续批不默认反复请求许可。
+1. 上游依据本书大纲、已接受正文和作者要求生成本书配置、卷章纲及首批可写材料。每章标风险和回报点。章纲目录、结构规划、可直接扩写的范围分别验收。
+2. 在本书配置中选择轻量、标准或严格档，默认标准；作者可按批调整。每章至少 3000 字，可按书调高。开篇要求、回报间隔、章末牵引、平台节点、更新节奏和平台红线均由本书配置启用。
+3. 主编验收当前执行包。首次开写时对照大纲和章纲落实文风；按 `knowledge_base_root` 查模块，按 `expression_skill_dirs` 定位外部表达技能。没有合适的文风来源时，用本章场景与作者选定写法。续章沿用已确认且适用的记录。
+4. 标准档每章共用一张章卡，记录硬点短引、状态变化、候选与稿件版本。事实 checker 默认另开上下文，只接收执行包、本章正文、上一卡与红线。关键章深审，揭晓章分两轮盲读。轻量档用精简卡，严格档逐章保留四阶段证据。
+5. 批末横读相邻章节，核对重复、节奏、伏笔和配置的回报间隔。主编统一裁决候选、更新正式实绩和进度；恢复时从最近有效章卡或已有报告指针接续。
 
-初始化与包规范见[上游初始化说明](zima-scroll-rod-and-chapter-outline/references/project-initialization.md)；正文执行见[下游流程](<zima-write-web story/references/workflow.md>)。
+配置字段见[上游初始化说明](zima-scroll-rod-and-chapter-outline/references/project-initialization.md)，章卡与档位见[下游审查说明](zima-write-web-story/references/execution-modes-and-feedback.md)，包状态、失效、入账及四项完成判断见[生命周期规范](zima-scroll-rod-and-chapter-outline/references/package-lifecycle.md)。
 
 ## 小说表达
 
-正文初稿与润色分用两个外部 skill：`human-writing` 负责初稿的正向生成，`humanizer-zh` 负责润色的定点修改。两者是外部安装项，按 [表达阶段主用 skill 分工](<zima-write-web story/references/expression-skills.md>) 的解析顺序定位实际路径；不可用时用本仓库的 [human-writing-fiction.md](<zima-write-web story/references/human-writing-fiction.md>) 与 [humanizer-zh-fiction.md](<zima-write-web story/references/humanizer-zh-fiction.md>) 兜底，并在阶段报告注明。`humanizer-zh` 源自 [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)（MIT），来源与许可见 [third-party/humanizer-zh](<zima-write-web story/third-party/humanizer-zh/SOURCE.md>)；`human-writing` 基于卡兹克的 [human-writing](https://github.com/KKKKhazix/human-writing) 1.1.0 固定版本改编，保留[来源与适配差异](<zima-write-web story/third-party/human-writing/SOURCE.md>)及 [MIT 许可](<zima-write-web story/third-party/human-writing/LICENSE>)。
+正文初稿与润色分用两个外部 skill：`human-writing` 负责初稿的正向生成，`humanizer-zh` 负责润色的定点修改。两者是外部安装项，按 [表达阶段主用 skill 分工](<zima-write-web-story/references/expression-skills.md>) 的解析顺序定位实际路径；不可用时用本仓库的 [human-writing-fiction.md](<zima-write-web-story/references/human-writing-fiction.md>) 与 [humanizer-zh-fiction.md](<zima-write-web-story/references/humanizer-zh-fiction.md>) 兜底，并在本档要求的记录中注明。`humanizer-zh` 源自 [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)（MIT），来源与许可见 [third-party/humanizer-zh](<zima-write-web-story/third-party/humanizer-zh/SOURCE.md>)；`human-writing` 基于卡兹克的 [human-writing](https://github.com/KKKKhazix/human-writing) 1.1.0 固定版本改编，保留[来源与适配差异](<zima-write-web-story/third-party/human-writing/SOURCE.md>)及 [MIT 许可](<zima-write-web-story/third-party/human-writing/LICENSE>)。
 
 初稿重人物目标、对白意图、视角和场景变化；润色减少重复解说，同时保护人物声音、关键因果、有意重复、必要慢场景与伏笔。破折号、纠正句式等按小说语境判断，不设机械禁词或删字比例。本书约束优先，表达优化不能擅改关键事件与知情顺序。
 
-## 备份与验证
+## 维护与验证
+
+从仓库根目录运行以下命令。上游的生命周期文件是维护源，两个安装包各自携带完整副本。三份角色正文位于下游的 `templates/source/`。
+
+```sh
+python -X utf8 scripts/sync-package-lifecycle.py
+python -X utf8 scripts/build-templates.py
+python -X utf8 scripts/verify_repository.py --self-test
+```
+
+两条生成命令均支持 `--check` 只读核验。分层核对的实施状态和行为验证见[本轮记录](verification/2026-11-30-tiered-review/status.md)。改动前的备份标签为 `backup/source-skills-before-20261130`。
+
+## 历史验证
 
 - 优化前完整源文件备份：标签 `backup/source-skills-before-20261012`，提交 `329f09d59ddcfba9bef060baa869ec35c3c10ad6`。
 - 实施范围与状态：[implementation-plan.md](docs/implementation-plan.md)。
 - 原版行为观察：[baseline-observations.md](verification/baseline-observations.md)。
-- 本轮改动、已执行检查和验证边界：[验证报告](verification/REPORT.md)。
+- 2026-10-12 改动、已执行检查和验证边界：[验证报告](verification/REPORT.md)。
 - 工作分支已合并到 `main`；合并后的文件、备份及仓库描述核对见[合并验证报告](verification/main-merge-report.md)。
-- 两套评测文件共 56 个案例定义。固定小型小说输入放在各自 `evals/fixtures/`。2026-11-16 实际运行的表达分工与通用边界用例见[同步验证记录](verification/2026-11-16-skill-sync.md)。
+- 2026-11-27 时两套评测共有 56 个案例定义。固定小型小说输入放在各自 `evals/fixtures/`。2026-11-16 实际运行的表达分工与通用边界用例见[同步验证记录](verification/2026-11-16-skill-sync.md)。
 - 首次选文风、有库与无库、同书续章和局部润色的实际表现见[2026-11-26 定向试跑](verification/2026-11-26-prose-style.md)。
 - 关键章盲读、跨场重复、原句还原和两种叙述声音的同题对照见[四组试验与采纳结论](verification/sepia-20261127/results.md)。
 - 源文件检查：Python 3.11+ 运行 `python -X utf8 scripts/verify_repository.py --self-test`。该检查验证格式、相对资源、fixture 和模板清单，不验证文学效果或客户端实际加载。

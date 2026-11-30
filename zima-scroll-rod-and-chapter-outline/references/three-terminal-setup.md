@@ -25,7 +25,7 @@ evals/
 scripts/
 ```
 
-`references/` 必须包含 `project-initialization.md`、`planning-harness.md` 和 `handoff-contract.md`；三端同步时不能只复制 `SKILL.md`，否则初始化、版本与交接规则会丢失。安装不要求另造一本书专属的 skill；本书资料放在项目已有文档中。
+`references/` 包含本 skill 本地的 [执行包生命周期](package-lifecycle.md)、[项目初始化](project-initialization.md)、[规划说明](planning-harness.md)和[交接契约](handoff-contract.md)。三端复制完整目录，安装后可单独使用；本书资料放在项目已有文档中。
 
 ## 手工复制
 
@@ -48,7 +48,11 @@ Copy-Item -Recurse -Force $src (Join-Path $project ".cursor\skills\zima-scroll-r
 powershell -ExecutionPolicy Bypass -File scripts/install-three-terminal-skills.ps1 -ProjectRoot "D:\your\novel-project"
 ```
 
-脚本会复制到三端技能目录，并保留同名目录结构。
+此命令默认安装上游。仓库中上下游源目录并列时，可加 `-SkillName zima-write-web-story` 安装正文 skill，三个安装目录都使用带连字符的技能标识。两个 skill 可以分开安装。
+
+旧版正文可能装在客户端的 `skills/zima-write-web story/`，其入口名与新版相同。安装器会先查三个客户端；任一旧目录仍有 `SKILL.md`，本次安装即在复制前停止，`-Force` 也适用。迁移时先将旧安装完整备份至三个客户端的技能目录之外，再退出旧入口；比对并保留书内定制，安装后逐端核实只有 `skills/zima-write-web-story/SKILL.md` 提供该技能。
+
+已有同名安装默认跳过。`-Force` 可覆盖同名源文件并保留目标中独有的文件。小说项目有定制时先生成到空临时项目，再逐项比对合并。正文 skill 的运行时角色文件按其三端安装说明分别放入项目角色目录。
 
 ## 三端调用口径
 
@@ -73,4 +77,6 @@ Get-FileHash "$project\.cursor\skills\$name\SKILL.md"
 
 三端 hash 应一致。若不一致，以源目录为准重新复制。
 
-同步后还应检查 `references/project-initialization.md`、`references/planning-harness.md` 与 `references/handoff-contract.md` 的 hash，而不只检查入口文件。
+以上是入口文件示例。实际同步时逐文件比较路径和 SHA256，包含本端生命周期副本、其余 references、evals 和安装脚本。
+
+维护者只编辑上游生命周期源，再从仓库根运行 `python -X utf8 scripts/sync-package-lifecycle.py`。使用 `python -X utf8 scripts/verify_repository.py --self-test` 核对下游副本逐字节相等以及模板与源一致。

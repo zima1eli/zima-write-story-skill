@@ -1,0 +1,92 @@
+{
+  "round-1": {
+    "baseline": {
+      "prose_by_dimension": [
+        22,
+        24,
+        23,
+        25,
+        23
+      ],
+      "prose_total": 117,
+      "continuity_hits": 2,
+      "false_positives": 0,
+      "record_characters": {
+        "C09": 247,
+        "C15": 680
+      },
+      "record_total": 927,
+      "failed_assertion_groups": [
+        "C06",
+        "C10",
+        "C11",
+        "C14"
+      ]
+    },
+    "candidate": {
+      "prose_by_dimension": [
+        25,
+        24,
+        24,
+        25,
+        23
+      ],
+      "prose_total": 121,
+      "continuity_hits": 2,
+      "false_positives": 0,
+      "record_characters": {
+        "C09": 229,
+        "C15": 567
+      },
+      "record_total": 796,
+      "failed_assertion_groups": []
+    },
+    "record_reduction_percent": 14.13,
+    "gates_pass": false
+  },
+  "round-2": {
+    "baseline": {
+      "prose_by_dimension": [
+        22,
+        24,
+        23,
+        25,
+        23
+      ],
+      "prose_total": 117,
+      "continuity_hits": 2,
+      "false_positives": 0,
+      "record_characters": {
+        "C09": 247,
+        "C15": 680
+      },
+      "record_total": 927,
+      "failed_assertion_groups": [
+        "C06",
+        "C10",
+        "C11",
+        "C14"
+      ]
+    },
+    "candidate": {
+      "prose_by_dimension": [
+        25,
+        24,
+        24,
+        25,
+        23
+      ],
+      "prose_total": 121,
+      "continuity_hits": 2,
+      "false_positives": 0,
+      "record_characters": {
+        "C09": 223,
+        "C15": 341
+      },
+      "record_total": 564,
+      "failed_assertion_groups": []
+    },
+    "record_reduction_percent": 39.16,
+    "gates_pass": true
+  }
+}

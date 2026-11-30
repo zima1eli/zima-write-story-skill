@@ -1,0 +1,45 @@
+{
+  "template_drift_rejected": true,
+  "check_read_only": true,
+  "generated_bytes_restored": true,
+  "lifecycle_byte_drift_rejected": true,
+  "lifecycle_bytes_restored": true,
+  "installs": [
+    {
+      "shell": "pwsh",
+      "skill": "zima-scroll-rod-and-chapter-outline",
+      "clients": 3,
+      "matching_files_each": 14,
+      "default_preserved_edit": true,
+      "force_preserved_extra": true
+    },
+    {
+      "shell": "pwsh",
+      "skill": "zima-write-web-story",
+      "clients": 3,
+      "matching_files_each": 34,
+      "default_preserved_edit": true,
+      "force_preserved_extra": true
+    },
+    {
+      "shell": "powershell",
+      "skill": "zima-scroll-rod-and-chapter-outline",
+      "clients": 3,
+      "matching_files_each": 14,
+      "default_preserved_edit": true,
+      "force_preserved_extra": true
+    },
+    {
+      "shell": "powershell",
+      "skill": "zima-write-web-story",
+      "clients": 3,
+      "matching_files_each": 34,
+      "default_preserved_edit": true,
+      "force_preserved_extra": true
+    }
+  ],
+  "legacy_collision_no_partial_install": [
+    "pwsh",
+    "powershell"
+  ]
+}
