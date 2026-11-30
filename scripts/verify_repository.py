@@ -17,6 +17,7 @@ SKILLS = {
     'zima-write-web-story': 'zima-write-web-story',
 }
 ROLES = ('content-writer', 'polisher', 'outline-checker')
+SHARED_SECTIONS = ('正式单章字数', '审查档位', '关键章判定')
 MAINTENANCE_SCRIPTS = ('verify_repository.py', 'build-templates.py', 'sync-package-lifecycle.py')
 LEGACY_ENTRY = 'zima-write-web story/SKILL.md'
 
@@ -81,6 +82,26 @@ def check_links(path, text):
             if not (path.parent / file_part).is_file():
                 errors.append(f'{path.name}: broken local link {target}')
     return errors, count
+
+
+def check_shared_sections(skill):
+    references = skill / 'references'
+    policy = references / 'package-lifecycle.md'
+    text = policy.read_text(encoding='utf-8-sig')
+    headings = re.findall(r'^## (.+)$', text, re.M)
+    errors = [f'{policy}: expected exactly one heading {name}' for name in SHARED_SECTIONS
+              if headings.count(name) != 1]
+    sources = [skill / 'SKILL.md', *references.glob('*.md'), *(skill / 'templates/source').glob('*.md')]
+    for doc in sources:
+        if doc == policy:
+            continue
+        body = doc.read_text(encoding='utf-8-sig')
+        for fragment in re.findall(r'package-lifecycle\.md#([^\s)`]+)', body):
+            if unquote(fragment) not in headings:
+                errors.append(f'{doc}: unknown lifecycle section {fragment}')
+        if re.search(r'(?:3[,，]?000|三千)\s*(?:个字符|个字|字)', body):
+            errors.append(f'{doc}: reference the shared chapter length rule')
+    return errors
 
 
 def template_body(client, role, content):
@@ -211,6 +232,7 @@ def verify(root):
     for folder, name in SKILLS.items():
         skill = root / folder
         try:
+            errors.extend(check_shared_sections(skill))
             entry = (skill / 'SKILL.md').read_text(encoding='utf-8-sig')
             fm = frontmatter(entry)
             if fm.get('name') != name or not fm.get('description'):
