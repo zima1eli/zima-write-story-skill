@@ -2,6 +2,8 @@
 
 备份标签 `backup/source-skills-before-20261130` 指向 `c9e19fb750a43bc2ada0a14ef96fc53d25631cdf`，已推送到既有仓库。工作分支为 `codex/tiered-review-20261130`。
 
+GitHub 已读回核对。技能、模板和评测一并发布的提交为 `45ad780fe0725142cb71c1e96fde280f7f9a1925`。首次推送后的 `refs/heads/main` 和 `refs/heads/codex/tiered-review-20261130` 均指向该提交，备份标签指向上述旧提交。本条回执随后随两分支更新；技能及模板字节与该发布提交一致。[技能发布提交](https://github.com/zima1eli/zima-write-story-skill/commit/45ad780fe0725142cb71c1e96fde280f7f9a1925)
+
 | 安装目标 | 实际处理范围 | 核对结果 |
 | --- | --- | --- |
 | 桌面源目录 | 旧正文目录和上游原件均移入带日期的本地备份，改用连字符目录 | 备份 13 + 30 个文件与起点一致；新版 14 + 34 个文件逐一与发布源 SHA256 一致 |
